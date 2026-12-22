@@ -1,0 +1,32 @@
+
+Airline,Date,rating,Review,Traveller_Type,Seat_Type,Recommended
+Air India,2026-01-05,2,Flight was delayed and staff were unhelpful,Family,Economy,No
+IndiGo,2026-01-07,4,Flight was comfortable and boarding was smooth,Solo,Economy,Yes
+Vistara,2026-01-09,5,Excellent service and friendly cabin crew,Couple,Business,Yes
+Air India,2026-01-12,1,Food was cold and seats were uncomfortable,Family,Economy,No
+IndiGo,2026-01-15,3,Flight was fine but baggage took too long,Solo,Economy,No
+SpiceJet,2026-01-18,2,Flight was delayed and customer service was poor,Family,Economy,No
+Vistara,2026-01-20,5,Great experience and comfortable seats,Business,Business,Yes
+Air India,2026-01-22,2,Staff were rude and food quality was bad,Couple,Economy,No
+IndiGo,2026-01-25,4,Quick boarding and clean aircraft,Solo,Economy,Yes
+SpiceJet,2026-01-27,1,Flight was cancelled without proper information,Family,Economy,No
+Air India,2026-02-02,3,Average flight but baggage handling was slow,Couple,Economy,No
+IndiGo,2026-02-04,5,Excellent crew and smooth journey,Solo,Economy,Yes
+Vistara,2026-02-06,4,Good food and comfortable journey,Family,Business,Yes
+SpiceJet,2026-02-08,2,Poor customer service and delayed departure,Solo,Economy,No
+Air India,2026-02-10,1,Uncomfortable seats and dirty aircraft,Family,Economy,No
+IndiGo,2026-02-12,4,Helpful staff and clean cabin,Couple,Economy,Yes
+Vistara,2026-02-14,5,Wonderful service and excellent food,Couple,Business,Yes
+SpiceJet,2026-02-16,3,Flight was okay but boarding was confusing,Solo,Economy,No
+Air India,2026-02-18,2,Baggage was lost and staff did not help,Family,Economy,No
+IndiGo,2026-02-20,4,On-time departure and friendly crew,Business,Economy,Yes
+Vistara,2026-03-02,3,Good service but expensive tickets,Couple,Business,Yes
+Air India,2026-03-04,1,Flight delayed and food was terrible,Solo,Economy,No
+SpiceJet,2026-03-06,2,Seats were uncomfortable and cabin was dirty,Family,Economy,No
+IndiGo,2026-03-08,5,Very smooth flight and excellent service,Couple,Economy,Yes
+Vistara,2026-03-10,4,Professional staff and comfortable seats,Business,Business,Yes
+Air India,2026-03-12,2,Long delay and poor communication,Family,Economy,No
+SpiceJet,2026-03-14,3,Average experience and slow baggage delivery,Solo,Economy,No
+IndiGo,2026-03-16,4,Good boarding experience and helpful crew,Family,Economy,Yes
+Vistara,2026-03-18,5,Excellent hospitality and clean aircraft,Couple,Business,Yes
+Air India,2026-03-20,1,Very poor service and uncomfortable journey,Solo,Economy,No
